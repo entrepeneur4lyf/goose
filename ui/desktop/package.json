@@ -45,7 +45,7 @@
     "@electron/remote": "^2.1.2",
     "@eslint/js": "^8.56.0",
     "@hey-api/openapi-ts": "^0.64.4",
-    "@modelcontextprotocol/sdk": "^1.8.0",
+    "@modelcontextprotocol/sdk": "^1.24.0",
     "@playwright/test": "^1.51.1",
     "@tailwindcss/line-clamp": "^0.4.4",
     "@tailwindcss/typography": "^0.5.15",
